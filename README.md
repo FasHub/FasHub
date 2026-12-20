@@ -38,7 +38,7 @@ I'm an **AI engineer** with a background in full-stack web, mobile and desktop d
   <img src="./assets/stat-contributions-year.svg" alt="2026 contributions: 6,517" width="250" height="114" />
   <img src="./assets/stat-contributions-all-time.svg" alt="All-time contributions: 9,391" width="250" height="114" />
   <img src="./assets/stat-commits-year.svg" alt="2026 visible commits: 18" width="250" height="114" />
-  <img src="./assets/stat-commits-all-time.svg" alt="All-time visible commits: 100" width="250" height="114" />
+  <img src="./assets/stat-commits-all-time.svg" alt="All-time visible commits: 99" width="250" height="114" />
 </p>
 
 **35 public repositories** · **35 stars earned**

@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "account": "FasHub",
-  "updated_at": "2026-12-19T09:11:09Z",
+  "updated_at": "2026-12-20T09:20:27Z",
   "year": 2026,
   "joined": "2021-04-04",
   "public_repositories": 35,
   "stars_earned": 35,
   "followers": 10,
   "commits_year": 18,
-  "commits_all_time": 100,
+  "commits_all_time": 99,
   "contributions_year": 6517,
   "contributions_all_time": 9391,
   "annual": [
@@ -38,9 +38,9 @@
     },
     {
       "year": 2025,
-      "commits": 15,
+      "commits": 14,
       "contributions": 2351,
-      "restricted": 2326
+      "restricted": 2328
     },
     {
       "year": 2026,
